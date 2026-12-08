@@ -1,6 +1,8 @@
 # Tiny Fight
 
-A small 2D fighting game written in [Brim](https://github.com/xyproto/brim), a dialect of C.
+A experimental example program for [Brim](https://github.com/xyproto/brim), a dialect of C.
+
+It's a small 2D fighting game, where the character fights a robot by tossing tiny hats at it.
 
 ### Dependencies
 
