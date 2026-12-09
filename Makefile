@@ -1,10 +1,10 @@
-tiny-fight: main.b
+robotfight: main.b
 	brim -o $@ main.b
 
-run: tiny-fight
-	./tiny-fight
+run: robotfight
+	./robotfight
 
 clean:
-	rm -f tiny-fight
+	rm -f robotfight
 
 .PHONY: run clean
