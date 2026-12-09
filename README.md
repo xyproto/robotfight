@@ -1,4 +1,4 @@
-# Tiny Fight
+# Robot Fight
 
 A example program for [Brim](https://github.com/xyproto/brim), a dialect of C.
 
@@ -6,9 +6,9 @@ It's a small 2D game, where the character fights a robot by tossing tiny hats at
 
 ### Dependencies
 
-Brim, SDL3 and FluidSynth, plus a General MIDI soundfont in `/usr/share/soundfonts/default.sf2` for the music.
+Brim, SDL3, FluidSynth and a GM soundfont in `/usr/share/soundfonts/default.sf2` for the music.
 
 ### General info
 
-* Version: 1.0.0
+* Version: 1.0.1
 * License: BSD-3
