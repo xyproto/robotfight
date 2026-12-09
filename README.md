@@ -10,5 +10,5 @@ Brim, SDL3, FluidSynth and a GM soundfont in `/usr/share/soundfonts/default.sf2`
 
 ### General info
 
-* Version: 1.0.1
+* Version: 1.1.0
 * License: BSD-3
